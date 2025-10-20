@@ -49,6 +49,7 @@
             btnAC = new Button();
             btnPercent = new Button();
             txtDisplays = new TextBox();
+            label1 = new Label();
             SuspendLayout();
             // 
             // btn0
@@ -62,84 +63,94 @@
             // 
             // btn2
             // 
+            btn2.BackColor = SystemColors.ControlLightLight;
             btn2.Location = new Point(127, 247);
             btn2.Name = "btn2";
             btn2.Size = new Size(37, 23);
             btn2.TabIndex = 1;
             btn2.Text = "2";
-            btn2.UseVisualStyleBackColor = true;
+            btn2.UseVisualStyleBackColor = false;
             // 
             // btn1
             // 
+            btn1.BackColor = SystemColors.ControlLightLight;
+            btn1.ForeColor = SystemColors.ActiveCaptionText;
             btn1.Location = new Point(71, 247);
             btn1.Name = "btn1";
             btn1.Size = new Size(37, 23);
             btn1.TabIndex = 2;
             btn1.Text = "1";
-            btn1.UseVisualStyleBackColor = true;
+            btn1.UseVisualStyleBackColor = false;
             // 
             // btn3
             // 
+            btn3.BackColor = SystemColors.ControlLightLight;
             btn3.Location = new Point(183, 247);
             btn3.Name = "btn3";
             btn3.Size = new Size(37, 23);
             btn3.TabIndex = 3;
             btn3.Text = "3";
-            btn3.UseVisualStyleBackColor = true;
+            btn3.UseVisualStyleBackColor = false;
             // 
             // btn4
             // 
+            btn4.BackColor = SystemColors.ControlLightLight;
             btn4.Location = new Point(71, 208);
             btn4.Name = "btn4";
             btn4.Size = new Size(37, 23);
             btn4.TabIndex = 4;
             btn4.Text = "4";
-            btn4.UseVisualStyleBackColor = true;
+            btn4.UseVisualStyleBackColor = false;
             // 
             // btn5
             // 
+            btn5.BackColor = SystemColors.ControlLightLight;
             btn5.Location = new Point(127, 208);
             btn5.Name = "btn5";
             btn5.Size = new Size(37, 23);
             btn5.TabIndex = 5;
             btn5.Text = "5";
-            btn5.UseVisualStyleBackColor = true;
+            btn5.UseVisualStyleBackColor = false;
             // 
             // btn7
             // 
+            btn7.BackColor = SystemColors.ControlLightLight;
             btn7.Location = new Point(71, 164);
             btn7.Name = "btn7";
             btn7.Size = new Size(37, 23);
             btn7.TabIndex = 6;
             btn7.Text = "7";
-            btn7.UseVisualStyleBackColor = true;
+            btn7.UseVisualStyleBackColor = false;
             // 
             // btn8
             // 
+            btn8.BackColor = SystemColors.ControlLightLight;
             btn8.Location = new Point(127, 164);
             btn8.Name = "btn8";
             btn8.Size = new Size(37, 23);
             btn8.TabIndex = 7;
             btn8.Text = "8";
-            btn8.UseVisualStyleBackColor = true;
+            btn8.UseVisualStyleBackColor = false;
             // 
             // btn6
             // 
+            btn6.BackColor = SystemColors.ControlLightLight;
             btn6.Location = new Point(183, 208);
             btn6.Name = "btn6";
             btn6.Size = new Size(37, 23);
             btn6.TabIndex = 8;
             btn6.Text = "6";
-            btn6.UseVisualStyleBackColor = true;
+            btn6.UseVisualStyleBackColor = false;
             // 
             // btn9
             // 
+            btn9.BackColor = SystemColors.ControlLightLight;
             btn9.Location = new Point(183, 164);
             btn9.Name = "btn9";
             btn9.Size = new Size(37, 23);
             btn9.TabIndex = 9;
             btn9.Text = "9";
-            btn9.UseVisualStyleBackColor = true;
+            btn9.UseVisualStyleBackColor = false;
             // 
             // btn00
             // 
@@ -161,12 +172,15 @@
             // 
             // btnEquals
             // 
-            btnEquals.Location = new Point(247, 287);
+            btnEquals.BackColor = Color.FromArgb(255, 128, 0);
+            btnEquals.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            btnEquals.Location = new Point(247, 281);
             btnEquals.Name = "btnEquals";
-            btnEquals.Size = new Size(37, 23);
+            btnEquals.Size = new Size(37, 32);
             btnEquals.TabIndex = 12;
             btnEquals.Text = "=";
-            btnEquals.UseVisualStyleBackColor = true;
+            btnEquals.UseVisualStyleBackColor = false;
+            btnEquals.Click += btnEquals_Click;
             // 
             // btnClear
             // 
@@ -176,9 +190,11 @@
             btnClear.TabIndex = 13;
             btnClear.Text = "Delete";
             btnClear.UseVisualStyleBackColor = true;
+            btnClear.Click += btnClear_Click;
             // 
             // btnDivide
             // 
+            btnDivide.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnDivide.Location = new Point(247, 126);
             btnDivide.Name = "btnDivide";
             btnDivide.Size = new Size(37, 23);
@@ -188,6 +204,7 @@
             // 
             // btnAdd
             // 
+            btnAdd.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnAdd.Location = new Point(247, 247);
             btnAdd.Name = "btnAdd";
             btnAdd.Size = new Size(37, 23);
@@ -197,6 +214,7 @@
             // 
             // btnSubtract
             // 
+            btnSubtract.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnSubtract.Location = new Point(247, 208);
             btnSubtract.Name = "btnSubtract";
             btnSubtract.Size = new Size(37, 23);
@@ -206,6 +224,7 @@
             // 
             // btnMultiply
             // 
+            btnMultiply.Font = new Font("Segoe UI", 9.75F, FontStyle.Regular, GraphicsUnit.Point, 0);
             btnMultiply.Location = new Point(247, 164);
             btnMultiply.Name = "btnMultiply";
             btnMultiply.Size = new Size(37, 23);
@@ -221,6 +240,7 @@
             btnAC.TabIndex = 18;
             btnAC.Text = "AC";
             btnAC.UseVisualStyleBackColor = true;
+            btnAC.Click += btnAC_Click;
             // 
             // btnPercent
             // 
@@ -233,16 +253,25 @@
             // 
             // txtDisplays
             // 
-            txtDisplays.Location = new Point(71, 74);
+            txtDisplays.Location = new Point(71, 67);
             txtDisplays.Name = "txtDisplays";
             txtDisplays.Size = new Size(213, 23);
             txtDisplays.TabIndex = 20;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(246, 75);
+            label1.Name = "label1";
+            label1.Size = new Size(0, 15);
+            label1.TabIndex = 21;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(397, 488);
+            Controls.Add(label1);
             Controls.Add(txtDisplays);
             Controls.Add(btnPercent);
             Controls.Add(btnAC);
@@ -266,6 +295,7 @@
             Controls.Add(btn0);
             Name = "Form1";
             Text = "CALCULATOR";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -293,5 +323,6 @@
         private Button btnAC;
         private Button btnPercent;
         private TextBox txtDisplays;
+        private Label label1;
     }
 }
