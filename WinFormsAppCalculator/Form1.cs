@@ -15,6 +15,10 @@ namespace WinFormsAppCalculator
 
         private void Form1_Load(object sender, EventArgs e)
         {
+
+            txtDisplays.Text = "0";
+            txtDisplays.TextAlign = HorizontalAlignment.Right;
+
             txtDisplays.Text = "0";
             btn0.Click += number_Click;
             btn1.Click += number_Click;
@@ -125,6 +129,11 @@ namespace WinFormsAppCalculator
             }
         }
 
+        private void txtDisplays_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
         /*private void btnEquals_Click(object sender, EventArgs e)
          {
              double secondValue;
@@ -181,5 +190,5 @@ namespace WinFormsAppCalculator
     }
 
 
-   
+
 }
